@@ -1,0 +1,4 @@
+.env 
+__pycache__/ 
+bugfixer.db 
+node_modules/ 
